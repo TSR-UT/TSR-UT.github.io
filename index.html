@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Texas Speedboat Racing</title>
+  <meta name="description" content="Texas Speedboat Racing is a student engineering team at the University of Texas building a speedboat for the PEP competition.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Texas Speedboat Racing home">
+    <span class="brand-mark" aria-hidden="true">TSR</span>
+    <span class="brand-name">Texas Speedboat Racing</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#progress">Progress</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- 1. Hero: navy. One message, one action. -->
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <h1>Texas Speedboat Racing</h1>
+      <p class="lede">A student engineering team at the University of Texas, building a speedboat for the PEP competition.</p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#contact">Get in touch</a>
+        <a class="text-link" href="#progress">See our progress &rarr;</a>
+      </div>
+    </div>
+
+    <!-- MEDIA: hero video or photo. Add later as media/hero.mp4 or media/hero.jpg. -->
+    <div class="media-slot media-hero" role="img" aria-label="Placeholder for a hero photo or video of the team">
+      <span class="slot-label">Hero video or photo</span>
+      <span class="slot-file">media/hero.mp4 or media/hero.jpg</span>
+    </div>
+  </section>
+
+  <!-- 2. Facts: cream, plain text, no decoration. -->
+  <section class="facts" aria-label="Team at a glance">
+    <dl class="fact-grid">
+      <div><dt>Competition</dt><dd>PEP</dd></div>
+      <div><dt>Institution</dt><dd>University of Texas</dd></div>
+      <div><dt>Stage</dt><dd>Design and build</dd></div>
+      <div><dt>Team size</dt><dd>To confirm</dd></div>
+    </dl>
+  </section>
+
+  <!-- 3. About: cream. -->
+  <section class="about" id="about">
+    <h2>About the team</h2>
+    <p class="prose">Texas Speedboat Racing (TSR) is a student club at the University of Texas. We compete in the PEP competition, and this site is where we share our progress as we build.</p>
+  </section>
+
+  <!-- 4. Progress: navy. Timeline, then expandable milestones. -->
+  <section class="progress" id="progress">
+    <h2>Where we are</h2>
+
+    <!-- Completion is set by the team, not calculated. Update the value and the width together. -->
+    <p class="progress-value">45% complete</p>
+    <div class="progress-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45" aria-label="Overall season completion">
+      <div class="progress-fill" style="width: 45%"></div>
+    </div>
+
+    <!-- Stage statuses are a draft: the team should confirm each one. -->
+    <ol class="timeline" aria-label="Season stages: Design in progress, Build in progress, Test not started, Race not started">
+      <li class="stage stage-active"><span class="stage-name">Design</span><span class="stage-state">In progress</span></li>
+      <li class="stage stage-active"><span class="stage-name">Build</span><span class="stage-state">In progress</span></li>
+      <li class="stage"><span class="stage-name">Test</span><span class="stage-state">Not started</span></li>
+      <li class="stage"><span class="stage-name">Race</span><span class="stage-state">Not started</span></li>
+    </ol>
+    <p class="updated">Last updated: <span>[date, team to fill in]</span></p>
+
+    <ul class="milestones">
+      <li class="milestone">
+        <details>
+          <summary>
+            <span class="status status-done">Complete</span>
+            <span class="ms-title">Powertrain wire harness</span>
+            <span class="ms-cue">View details</span>
+          </summary>
+          <div class="ms-body">
+            <!-- MEDIA: photo of the finished powertrain harness. Add as media/harness.jpg. -->
+            <div class="media-slot" role="img" aria-label="Placeholder for a photo of the finished powertrain harness">
+              <span class="slot-label">Photo: powertrain harness</span>
+              <span class="slot-file">media/harness.jpg</span>
+            </div>
+            <div class="ms-text">
+              <h3 class="label">What it is</h3>
+              <p>Placeholder: a short description of the powertrain wire harness, what it connects, and what it was built from.</p>
+              <h3 class="label">How it fits the boat</h3>
+              <p>Placeholder: how the harness links the powertrain to the boat's electrical and control systems.</p>
+            </div>
+          </div>
+        </details>
+      </li>
+      <li class="milestone">
+        <div class="ms-row">
+          <span class="status status-next">Next</span>
+          <span class="ms-title">Next milestone</span>
+          <span class="ms-cue">To be added by the team</span>
+        </div>
+      </li>
+    </ul>
+
+    <div class="media-grid">
+      <!-- MEDIA: shop and build footage. Add later as media/shop-work.mp4. -->
+      <div class="media-slot" role="img" aria-label="Placeholder for shop and build footage, to be added later">
+        <span class="slot-label">Video: shop and build work</span>
+        <span class="slot-file">media/shop-work.mp4 (add later)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Team: cream. -->
+  <section class="team" id="team">
+    <h2>The team</h2>
+    <!-- MEDIA: team photo. Add as media/team.jpg. -->
+    <div class="media-slot media-wide" role="img" aria-label="Placeholder for a team photo">
+      <span class="slot-label">Team photo</span>
+      <span class="slot-file">media/team.jpg (add later)</span>
+    </div>
+  </section>
+
+  <!-- 6. Contact: navy. One form, one action. Opens the visitor's email app addressed to the club. -->
+  <section class="join" id="contact">
+    <h2>Contact us</h2>
+    <p class="prose">Students at UT who are interested in engineering and racing are welcome. Sponsors and judges can get in touch too.</p>
+
+    <form class="contact-form" id="contact-form">
+      <div class="field-row">
+        <label>
+          <span class="field-label">First name</span>
+          <input type="text" name="first" required autocomplete="given-name">
+        </label>
+        <label>
+          <span class="field-label">Last name</span>
+          <input type="text" name="last" required autocomplete="family-name">
+        </label>
+      </div>
+      <label>
+        <span class="field-label">Email</span>
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>
+        <span class="field-label">Phone (optional)</span>
+        <input type="tel" name="phone" autocomplete="tel">
+      </label>
+      <label>
+        <span class="field-label">Message</span>
+        <textarea name="message" rows="6" required></textarea>
+      </label>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-accent">Send message</button>
+        <p class="form-note">This opens your email app with your message addressed to the team. Nothing is stored on this website.</p>
+      </div>
+    </form>
+
+    <p class="partners">Partner logos will appear here once confirmed.</p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Texas Speedboat Racing &middot; University of Texas</p>
+</footer>
+
+<script src="contact.js" defer></script>
+</body>
+</html>
