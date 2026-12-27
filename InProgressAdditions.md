@@ -6,7 +6,7 @@ Items flagged as in progress. Each one is either waiting on a decision, on conte
 
 - **Direct delivery for the contact form.** The form currently opens the visitor's email app, addressed to texasspeedboatracing@gmail.com. Messages sent directly to the inbox would need a free form service (Web3Forms or Formspree). That means creating an account and giving the access key to the site. Decision needed: keep the email-app approach, or set up a form service.
 - **Public or private contact address.** The address is visible in `contact.js`. A form service would hide it.
-- **Design direction documents.** The Navy, cream, and orange palette is in place, but `PRODUCT.md` and the `.impeccable/` surface brief still describe the earlier Nautical direction. A new `DESIGN.md` and direction contract are needed before the impeccable workflow is used again.
+- **Design documents.** The surface brief in `.impeccable/surfaces/index-html.md` now describes the Navy, cream, and orange direction. A `DESIGN.md` for the new direction is still needed before the impeccable workflow is used again.
 - **Color treatment for the detector's two intentional findings.** The cream background (the chosen palette) and the grid texture in the media slots are flagged by the design detector. Suppressing them would hide the rule for the whole file, so that needs your OK.
 
 ## Waiting on team content
